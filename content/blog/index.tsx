@@ -113,6 +113,7 @@ import bloomerangIntegrationsOverview from '@/app/blog/bloomerang-integrations-o
 import mindbodyDataMigrationChecklist from '@/app/blog/mindbody-data-migration-checklist/post';
 import bloomerangThankYouEmailsReceipts from '@/app/blog/bloomerang-thank-you-emails-receipts/post';
 import mindbodyMarketingSuiteAutomatedEmails from '@/app/blog/mindbody-marketing-suite-automated-emails/post';
+import mindbodyIntroOffersLeadFollowUp from '@/app/blog/mindbody-intro-offers-lead-follow-up/post';
 
 export * from './types';
 
@@ -145,6 +146,7 @@ export const posts: BlogPost[] = [
       mindbodyDataMigrationChecklist,
       bloomerangThankYouEmailsReceipts,
       mindbodyMarketingSuiteAutomatedEmails,
+      mindbodyIntroOffersLeadFollowUp,
 ];
 
 /* ─────────────────────────── Selectors ───────────────────────────────────
